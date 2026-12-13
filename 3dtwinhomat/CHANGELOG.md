@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.24.0
+
+- Tor und Rollläden zurücksetzen (Ansicht, „Mehr“, Taste N, Bediener und
+  Verwalter) – die Anzeige zeigt auf allen Geräten Tore zu und Rollläden offen, an Home Assistant geht nichts; die
+  nächste neuere Meldung gilt wieder. Die Stellung eines Tors, das nur seine Fahrt meldet, leitet der Server ab und
+  merkt sie sich. Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.24.0.
+
 ## 0.23.0
 
 - Gesamtsicherung (Bereich „Benutzer“, nur Verwalter) – alle Daten als
