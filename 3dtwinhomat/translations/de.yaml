@@ -1,0 +1,7 @@
+# 3DTwinHOMat · © 2026 Oliver Tesch · T3SCH.digital
+configuration:
+  andere_benutzer:
+    name: Rolle der anderen Benutzer
+    description: >-
+      Administratoren von Home Assistant verwalten das Haus immer. Alle anderen Benutzer
+      dürfen entweder schalten (bediener) oder nur ansehen (betrachter).

@@ -1,0 +1,21 @@
+# 3DTwinHOMat – App für Home Assistant (Release-Kanal) · © 2026 Oliver Tesch · T3SCH.digital
+#
+# Prüfung bei jedem Pull Request und jedem Push auf main: nur veröffentlichte Versionen, Paket vom öffentlichen
+# Release, keine Adressen aus dem Heimnetz (werkzeuge/pruefe.sh).
+name: pruefung
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pruefung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Quelltext holen
+        uses: actions/checkout@v4
+
+      - name: Release-Kanal prüfen
+        run: sh werkzeuge/pruefe.sh

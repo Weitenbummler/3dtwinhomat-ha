@@ -1,0 +1,23 @@
+# 3DTwinHOMat ohne Home Assistant OS (Home Assistant als Container o. ä.).
+# © 2026 Oliver Tesch · T3SCH.digital
+# Start:  DREIDTWINHOMAT_HA_TOKEN=… docker compose up -d --build
+# Das Token ist ein langlebiges Zugriffstoken aus Home Assistant (Profil → Sicherheit).
+# Es gehört nicht in diese Datei, sondern in die Umgebung oder eine .env-Datei daneben.
+services:
+  3dtwinhomat:
+    build:
+      context: ./3dtwinhomat
+      args:
+        BUILD_VERSION: "0.22.0"
+    image: 3dtwinhomat:0.22.0
+    restart: unless-stopped
+    # Host-Netz: Den ersten Verwalter legt man an derselben Maschine unter http://localhost:8090 an.
+    network_mode: host
+    environment:
+      DREIDTWINHOMAT_HA_ADRESSE: "${DREIDTWINHOMAT_HA_ADRESSE:-http://localhost:8123}"
+      DREIDTWINHOMAT_HA_TOKEN: "${DREIDTWINHOMAT_HA_TOKEN:?Token aus Home Assistant fehlt}"
+      DREIDTWINHOMAT_PORT: "8090"
+    volumes:
+      - daten:/data
+volumes:
+  daten:

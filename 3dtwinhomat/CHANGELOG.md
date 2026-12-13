@@ -1,0 +1,51 @@
+# Änderungen
+
+## 0.22.0
+
+- Geräte aus Home Assistant (Reiter „Smart Home“, nur Verwalter) mit
+  Vorschlägen je Raum, Bereich je Raum, „Zeigen“ und „Ausgewählte übernehmen“; Energie aus den Energie-Einstellungen
+  von Home Assistant; Leuchten verschieben (Taste L); lesbare Namen für Leuchten und Nebengebäude ohne eigenen Namen.
+  Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.22.0.
+
+## 0.21.0
+
+- Wärmebild der Räume aus den Raumfühlern (Schätzung aus Nachbarräumen,
+  Nebengebäude, Außentemperatur, Legende, Knopf „Wärmebild“ und Taste T), Werte unter dem Zeiger im Feld am Rand mit
+  Linie, keine Werte ohne Inhalt, einheitliche Temperaturen, Raumnamen frei von Wänden.
+  Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.21.0.
+
+## 0.20.0
+
+- Gartenausstattung mit 17 Arten (Pool, Trampolin, Schaukel, Carport,
+  Waldschänke, Spielhaus auf Stelzen, Stelzenhaus mit Veranda u. a.), Pool aus dem Hausprofil im Garten.
+  Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.20.0.
+
+## 0.19.0
+
+- Hecken (sommergrün und immergrün) mit Länge, Breite und Höhe, die an
+  Grenze, Zaun, Hauswand, Fläche oder anderer Hecke einrasten; Konifere als Säule, Kegel oder Polster.
+  Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.19.0.
+
+## 0.18.1
+
+- Bäume und Sträucher ohne Durchscheinen, Sträucher im Winter kahl.
+  Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.18.1.
+
+## 0.18.0
+
+- Assistent „Eigenes Haus“ in
+  sechs Schritten mit Räumen aus den Bereichen von Home Assistant, Fenstern und Türen per Tippen, Umgebung aus
+  amtlichen Daten (LoD2, DGM, ALKIS) direkt in der App, Vorlagenbild zum Nachzeichnen, Haus löschen mit Papierkorb im
+  Verlauf. Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.18.0.
+
+## 0.17.0
+
+- Eigenes Haus per
+  Assistent oder LoD2, Haus-ZIP (auch zum Ersetzen), schwebende Bedienung, Lichterketten an Dach und Zaun,
+  Baufortschritt auf langsamen Geräten, Wandtablet über die Karte im Dashboard (Port 8099, Geräteschlüssel), Zeile
+  „Blick“ der Diagnose als Startansicht. Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.17.0.
+
+## 0.15.0
+
+- Erste Fassung als App für Home Assistant: Oberfläche in der Seitenleiste (Ingress),
+  Anmeldung über Home Assistant, Verbindung über den Supervisor, Daten im Backup.

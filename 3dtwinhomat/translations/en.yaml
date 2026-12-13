@@ -1,0 +1,7 @@
+# 3DTwinHOMat · © 2026 Oliver Tesch · T3SCH.digital
+configuration:
+  andere_benutzer:
+    name: Role of other users
+    description: >-
+      Home Assistant administrators always manage the house. All other users may either
+      switch (bediener) or only look (betrachter).

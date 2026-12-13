@@ -1,0 +1,60 @@
+#!/bin/sh
+# 3DTwinHOMat – App für Home Assistant (Release-Kanal) · © 2026 Oliver Tesch · T3SCH.digital
+#
+# Prüfung des Release-Kanals, lokal und in der CI:
+#  - nur veröffentlichte Versionen (MAJOR.MINOR.PATCH, keine Testfassung)
+#  - gleiche Version in version.properties, 3dtwinhomat/config.yaml, Dockerfile (BUILD_VERSION) und compose.yaml
+#  - Abschnitt der Version in 3dtwinhomat/CHANGELOG.md, keine Abschnitte von Testfassungen
+#  - Paket wird vom öffentlichen Release geladen (B10.4), keine Adressen aus dem Heimnetz
+#  - Urheberhinweis in den ersten 5 Zeilen der eigenen Dateien, Syntax des Startskripts
+#
+# Aufruf:   sh werkzeuge/pruefe.sh
+# Rückgabe: 0 = in Ordnung, 1 = mindestens ein Fehler.
+
+set -u
+cd "$(dirname "$0")/.."
+HINWEIS="© 2026 Oliver Tesch · T3SCH.digital"
+fehler=0
+melde() { echo "Fehler: $*" >&2; fehler=1; }
+
+version=$(sed -n 's/^version=//p' version.properties)
+echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || melde "version.properties: $version ist keine veröffentlichte Version"
+
+app=$(sed -n 's/^version: *"\{0,1\}\([^"]*\)"\{0,1\} *$/\1/p' 3dtwinhomat/config.yaml)
+[ "$app" = "$version" ] || melde "3dtwinhomat/config.yaml: version $app, version.properties: $version"
+
+docker=$(sed -n 's/^ARG BUILD_VERSION=//p' 3dtwinhomat/Dockerfile)
+[ "$docker" = "$version" ] || melde "Dockerfile: BUILD_VERSION $docker, version.properties: $version"
+
+compose=$(sed -n 's/^ *BUILD_VERSION: *"\{0,1\}\([^"]*\)"\{0,1\} *$/\1/p' compose.yaml)
+[ "$compose" = "$version" ] || melde "compose.yaml: BUILD_VERSION $compose, version.properties: $version"
+grep -q "image: 3dtwinhomat:$version\$" compose.yaml || melde "compose.yaml: image nicht 3dtwinhomat:$version"
+
+grep -q "^## $version\$" 3dtwinhomat/CHANGELOG.md || melde "3dtwinhomat/CHANGELOG.md: Abschnitt „## $version“ fehlt"
+if grep -qi 'vorab\|Testfassung' 3dtwinhomat/CHANGELOG.md 3dtwinhomat/config.yaml 3dtwinhomat/Dockerfile compose.yaml version.properties; then
+    melde "Hinweis auf eine Testfassung im Release-Kanal"
+fi
+
+grep -q '^ARG PAKET=https://github\.com/.*/releases/download/v${BUILD_VERSION}/3DTwinHOMat-${BUILD_VERSION}-server\.tar$' 3dtwinhomat/Dockerfile \
+    || melde "Dockerfile lädt das Paket nicht vom öffentlichen Release als 3DTwinHOMat-<version>-server.tar (B10.4)"
+
+if git grep -n -E '192\.168\.|\.home\b|:3000/' -- . ':!werkzeuge/pruefe.sh' >/dev/null; then
+    git grep -n -E '192\.168\.|\.home\b|:3000/' -- . ':!werkzeuge/pruefe.sh' >&2
+    melde "Adresse aus dem Heimnetz im Release-Kanal"
+fi
+
+sh -n 3dtwinhomat/start.sh || melde "3dtwinhomat/start.sh: Syntaxfehler"
+
+for datei in $(git ls-files); do
+    case "$datei" in
+        *.sh | *.yml | *.yaml | *.properties | */Dockerfile | .gitignore) ;;
+        *) continue ;;
+    esac
+    [ -f "$datei" ] || continue
+    head -n 5 "$datei" | grep -qF "$HINWEIS" || melde "Urheberhinweis fehlt: $datei"
+done
+
+if [ "$fehler" -eq 0 ]; then
+    echo "Prüfung des Release-Kanals in Ordnung (Version $version)."
+fi
+exit "$fehler"
