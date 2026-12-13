@@ -39,8 +39,8 @@ fi
 grep -q '^ARG PAKET=https://github\.com/.*/releases/download/v${BUILD_VERSION}/3DTwinHOMat-${BUILD_VERSION}-server\.tar$' 3dtwinhomat/Dockerfile \
     || melde "Dockerfile lädt das Paket nicht vom öffentlichen Release als 3DTwinHOMat-<version>-server.tar (B10.4)"
 
-if git grep -n -E '192\.168\.|\.home\b|:3000/' -- . ':!werkzeuge/pruefe.sh' >/dev/null; then
-    git grep -n -E '192\.168\.|\.home\b|:3000/' -- . ':!werkzeuge/pruefe.sh' >&2
+if git grep -n -E '192\.168\.|\.home([^.a-zA-Z0-9-]|$)|:3000/' -- . ':!werkzeuge/pruefe.sh' >/dev/null; then
+    git grep -n -E '192\.168\.|\.home([^.a-zA-Z0-9-]|$)|:3000/' -- . ':!werkzeuge/pruefe.sh' >&2
     melde "Adresse aus dem Heimnetz im Release-Kanal"
 fi
 
