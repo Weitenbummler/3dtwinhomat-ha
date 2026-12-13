@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.23.0
+
+- Gesamtsicherung (Bereich „Benutzer“, nur Verwalter) – alle Daten als
+  eine ZIP-Datei herunterladen und in einer anderen App oder auf einem anderen Rechner einspielen, mit Prüfung,
+  Vorschau, Rückfrage und Neustart; der bisherige Stand bleibt unter `/data/.gesamtsicherung-vorher/`. Paket ohne
+  Quelltext-Karte. Änderungen im Einzelnen: CHANGELOG von 3DTwinHOMat 0.23.0.
+
 ## 0.22.0
 
 - Geräte aus Home Assistant (Reiter „Smart Home“, nur Verwalter) mit
