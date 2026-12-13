@@ -4,7 +4,7 @@
 <a href="#deutsch">Deutsch weiter unten</a></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.25.0-17191d">
+<img alt="Version" src="https://img.shields.io/badge/version-0.25.1-17191d">
 <img alt="Architectures" src="https://img.shields.io/badge/arch-aarch64%20%7C%20amd64-17191d">
 <img alt="Status" src="https://img.shields.io/badge/status-in%20development-8eb3ff">
 <img alt="Licence" src="https://img.shields.io/badge/licence-free%20private%20use-69717d">
@@ -24,7 +24,7 @@ show up, temperatures colour a heat map and the energy panel shows where your po
 weather follow the real time and place.
 
 This repository turns 3DTwinHOMat into a Home Assistant app (formerly “add-on”) for Home Assistant OS and Supervised.
-It contains released versions only. 3DTwinHOMat is still in development (version 0.25.0); a website with FAQ
+It contains released versions only. 3DTwinHOMat is still in development (version 0.25.1); a website with FAQ
 follows with version 1.0.
 
 ## Features
@@ -112,8 +112,13 @@ With an AI that understands images you can describe your house from photos and p
 the instructions for you, the task and rules for the AI and a valid example; the app checks every result. The packs are
 also in the app (Help → “Describing the house with AI”).
 
+Simplest way: give an AI with internet access the link to the start file and write “Read this file and work through it
+with me.” – it fetches the packs itself:
+`https://raw.githubusercontent.com/Weitenbummler/3dtwinhomat-ha/main/ki/3dtwinhomat-ki-start-en.md`
+
 | Step | Pack |
 |---|---|
+| Start (all steps in turn) | [ki/3dtwinhomat-ki-start-en.md](ki/3dtwinhomat-ki-start-en.md) |
 | 0 Preparation | [ki/3dtwinhomat-ki-0-vorbereitung-en.md](ki/3dtwinhomat-ki-0-vorbereitung-en.md) |
 | 1 Building shell | [ki/3dtwinhomat-ki-1-huelle-en.md](ki/3dtwinhomat-ki-1-huelle-en.md) |
 | 2 Windows, doors, gates | [ki/3dtwinhomat-ki-2-oeffnungen-en.md](ki/3dtwinhomat-ki-2-oeffnungen-en.md) |
@@ -160,7 +165,7 @@ Fenster sind zu sehen, Temperaturen färben ein Wärmebild und das Feld Energie 
 Jahreszeit, Nacht und Wetter folgen der echten Zeit und dem Ort.
 
 Dieses Repository macht 3DTwinHOMat zu einer App (früher „Add-on“) für Home Assistant OS und Supervised. Hier stehen
-nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.25.0); eine Website mit Häufigen
+nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.25.1); eine Website mit Häufigen
 Fragen folgt mit Version 1.0.
 
 ## Funktionen
@@ -248,8 +253,13 @@ Mit einer KI, die Bilder versteht, beschreibst du dein Haus aus Fotos und Pläne
 enthält die Anleitung für dich, Auftrag und Regeln für die KI und ein gültiges Beispiel; die App prüft jedes Ergebnis.
 Die Pakete gibt es auch in der App (Hilfe → „Haus mit KI beschreiben“).
 
+Am einfachsten: Gib einer KI mit Internetzugang den Link zur Startdatei und schreib dazu „Lies diese Datei und arbeite
+sie mit mir ab.“ – sie holt sich die Pakete selbst:
+`https://raw.githubusercontent.com/Weitenbummler/3dtwinhomat-ha/main/ki/3dtwinhomat-ki-start-de.md`
+
 | Stufe | Paket |
 |---|---|
+| Start (alle Stufen nacheinander) | [ki/3dtwinhomat-ki-start-de.md](ki/3dtwinhomat-ki-start-de.md) |
 | 0 Vorbereitung | [ki/3dtwinhomat-ki-0-vorbereitung-de.md](ki/3dtwinhomat-ki-0-vorbereitung-de.md) |
 | 1 Hülle | [ki/3dtwinhomat-ki-1-huelle-de.md](ki/3dtwinhomat-ki-1-huelle-de.md) |
 | 2 Fenster, Türen, Tore | [ki/3dtwinhomat-ki-2-oeffnungen-de.md](ki/3dtwinhomat-ki-2-oeffnungen-de.md) |

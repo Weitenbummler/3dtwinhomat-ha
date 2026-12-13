@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.25.1
+
+- Haus mit KI beschreiben: Startdatei – einer KI mit Internetzugang genügt ihr Link und „Lies diese Datei und arbeite sie
+  mit mir ab.“; sie lädt die Pakete der Stufen selbst und arbeitet sie nacheinander mit Ihnen ab.
+
 ## 0.25.0
 
 - Haus mit KI beschreiben: In der Hilfe gibt es sechs Pakete (Vorbereitung, Hülle aus Fotos und einem Maß, Fenster und
