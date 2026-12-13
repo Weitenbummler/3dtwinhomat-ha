@@ -5,3 +5,5 @@ configuration:
     description: >-
       Administratoren von Home Assistant verwalten das Haus immer. Alle anderen Benutzer
       dürfen entweder schalten (bediener) oder nur ansehen (betrachter).
+network:
+  8099/tcp: Direkter Zugang für Wandtablets mit Geräteschlüssel (leer = aus)

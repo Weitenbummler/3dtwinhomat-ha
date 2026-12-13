@@ -1,0 +1,42 @@
+# 3DTwinHOMat – Vorlage für Fehlermeldungen auf GitHub · © 2026 Oliver Tesch · T3SCH.digital
+name: Bug report / Fehler melden
+description: Something does not work as expected. / Etwas funktioniert nicht wie erwartet.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or German is fine. Please never post access tokens, device addresses with `geraet=` or other secrets.
+        Deutsch oder Englisch ist gleich recht. Bitte nie Zugriffstokens, Geräteadressen mit `geraet=` oder andere Geheimnisse einstellen.
+  - type: input
+    id: version
+    attributes:
+      label: Version of 3DTwinHOMat / Version von 3DTwinHOMat
+      placeholder: "0.22.0"
+    validations:
+      required: true
+  - type: input
+    id: ha
+    attributes:
+      label: Home Assistant (version, OS or Supervised, device) / Home Assistant (Version, OS oder Supervised, Gerät)
+      placeholder: "2026.12.1, Home Assistant OS, Raspberry Pi 5"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device / Browser und Gerät
+      placeholder: "Safari on iPad, Chrome on Windows, Fully Kiosk Browser …"
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: What happened, what did you expect? / Was ist passiert, was hast du erwartet?
+      description: Steps to reproduce, screenshots welcome. / Schritte zum Nachstellen, Bildschirmfotos gern.
+    validations:
+      required: true
+  - type: textarea
+    id: protokoll
+    attributes:
+      label: App log / Protokoll der App
+      description: Settings → Apps → 3DTwinHOMat → Log. / Einstellungen → Apps → 3DTwinHOMat → Protokoll.
+      render: text

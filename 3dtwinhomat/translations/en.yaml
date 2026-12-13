@@ -5,3 +5,5 @@ configuration:
     description: >-
       Home Assistant administrators always manage the house. All other users may either
       switch (bediener) or only look (betrachter).
+network:
+  8099/tcp: Direct access for wall tablets with a device key (empty = off)

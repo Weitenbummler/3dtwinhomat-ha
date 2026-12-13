@@ -1,0 +1,12 @@
+# 3DTwinHOMat – Vorlage für Ideen auf GitHub · © 2026 Oliver Tesch · T3SCH.digital
+name: Idea / Idee
+description: Suggest a feature or improvement. / Eine Funktion oder Verbesserung vorschlagen.
+labels: ["idee"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: What would you like to do with 3DTwinHOMat? / Was möchtest du mit 3DTwinHOMat machen?
+      description: Describe the goal, not only the solution. / Beschreibe das Ziel, nicht nur die Lösung.
+    validations:
+      required: true

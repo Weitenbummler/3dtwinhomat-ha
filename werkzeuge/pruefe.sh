@@ -7,6 +7,7 @@
 #  - Abschnitt der Version in 3dtwinhomat/CHANGELOG.md, keine Abschnitte von Testfassungen
 #  - Paket wird vom öffentlichen Release geladen (B10.4), keine Adressen aus dem Heimnetz
 #  - Urheberhinweis in den ersten 5 Zeilen der eigenen Dateien, Syntax des Startskripts
+#  - Lizenz, Dokumentation (Englisch und Deutsch), Symbol und Logo, Issue-Vorlage, Abschnitte und Bilder der README
 #
 # Aufruf:   sh werkzeuge/pruefe.sh
 # Rückgabe: 0 = in Ordnung, 1 = mindestens ein Fehler.
@@ -44,6 +45,23 @@ if git grep -n -E '192\.168\.|\.home\b|:3000/' -- . ':!werkzeuge/pruefe.sh' >/de
 fi
 
 sh -n 3dtwinhomat/start.sh || melde "3dtwinhomat/start.sh: Syntaxfehler"
+
+# Darstellung auf GitHub und in Home Assistant (Richtlinien von Home Assistant für Apps): Pflichtdateien, Abschnitte
+# der README in beiden Sprachen, jedes eingebundene Bild vorhanden.
+for datei in LICENSE.md THIRD-PARTY-NOTICES.md 3dtwinhomat/DOCS.md 3dtwinhomat/DOCS.de.md 3dtwinhomat/README.md \
+    3dtwinhomat/icon.png 3dtwinhomat/logo.png .github/ISSUE_TEMPLATE/fehler.yml; do
+    [ -f "$datei" ] || melde "$datei fehlt"
+done
+for abschnitt in "## About" "## Features" "## Screenshots" "## Installation" "## Privacy" "## Support" "## Licence" \
+    "## Worum es geht" "## Funktionen" "## Bilder" "## Installieren" "## Datenschutz" "## Hilfe und Fehler melden" "## Lizenz"; do
+    grep -qx "$abschnitt" README.md || melde "README.md: Abschnitt „$abschnitt“ fehlt"
+done
+grep -q "Inhaber Oliver&nbsp;Tesch" README.md || melde "README.md: Markenzeile „Inhaber Oliver&nbsp;Tesch“ fehlt (B7.2)"
+grep -q "supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2F" README.md \
+    || melde "README.md: Knopf „Repository hinzufügen“ fehlt"
+for bild in $(grep -oE '\]\((bilder|3dtwinhomat)/[^)]+\.(jpg|png)\)|src="(bilder|3dtwinhomat)/[^"]+"' README.md | sed -E 's/^\]\(//; s/\)$//; s/^src="//; s/"$//'); do
+    [ -f "$bild" ] || melde "README.md: Bild $bild fehlt"
+done
 
 for datei in $(git ls-files); do
     case "$datei" in
