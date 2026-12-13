@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.27.0
+
+- Fenster und Türen mit zwei Flügeln (`fluegel: 2`) und Anschlag links oder rechts. Offen stehen sie 45° nach innen,
+  bei zwei Flügeln jeder für sich (`offen_links`, `offen_rechts`), ohne Spalt an der Zarge.
+- Dachfenster sind durchsichtig und klappen offen unten nach außen auf.
+
 ## 0.26.0
 
 - Kamerafahrten: „Mehr“ → „Fahrten“ (Taste F) spielt gespeicherte Fahrten ab; Verwalter merken den aktuellen Blick

@@ -86,6 +86,8 @@ File `profil.yaml`, format `3dtwinhomat-profil/1`. **Muss** = required, **Kann**
 | `oeffnungen[].anbau` | Kann | Kennung aus Anbauten | Nur für Öffnungen in der Wand eines Anbaus (Haustür im Vorbau, Garagentor): Kennung des Anbaus. Wand und Abstand zählen dann am Umriss des Anbaus. · Beispiel: `garage` |
 | `oeffnungen[].gitter` | Kann | Zahl in m, 0.2 bis 2 | Absturzgitter außen vor dem Fenster, z. B. bei niedriger Brüstung oder französischem Balkon: Höhe über der Unterkante der Öffnung. · Beispiel: `0.9` |
 | `oeffnungen[].glaseinsatz` | Kann | Zahl in m, 0.1 bis 1.5 | Nur für Türen: Glasfeld im oberen Teil des Türblatts, z. B. bei einer Landhaustür mit kleinem Fenster. Höhe des Glases; darunter wird das Türblatt mit Füllungen gezeichnet. · Beispiel: `0.45` |
+| `oeffnungen[].fluegel` | Kann | ganze Zahl, 1 bis 2 | Anzahl der Flügel: 2 teilt die Öffnung in der Mitte (50:50), jeder Flügel ist außen angeschlagen, z. B. ein zweiflügeliges Fenster oder eine Terrassentür mit Stulp. · Standard: 1 · Beispiel: `2` · Hinweis: Offen stehen die Flügel in der 3D-Ansicht 45° nach innen; mit „offen_links“ und „offen_rechts“ lässt sich jeder Flügel einzeln zuordnen. |
+| `oeffnungen[].anschlag` | Kann | Auswahl: `links` (links), `rechts` (rechts) | Seite der Bänder (Scharniere), von innen gesehen. Bei zwei Flügeln: der Flügel, der zuerst aufgeht. · Standard: links · Beispiel: `rechts` |
 
 ## Example
 
