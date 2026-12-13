@@ -59,6 +59,9 @@ done
 grep -q "Inhaber Oliver&nbsp;Tesch" README.md || melde "README.md: Markenzeile „Inhaber Oliver&nbsp;Tesch“ fehlt (B7.2)"
 grep -q "supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2F" README.md \
     || melde "README.md: Knopf „Repository hinzufügen“ fehlt"
+for paket in $(grep -oE '\]\(ki/[^)]+\.md\)' README.md | sed -E 's/^\]\(//; s/\)$//'); do
+    [ -f "$paket" ] || melde "README.md: KI-Paket $paket fehlt"
+done
 for bild in $(grep -oE '\]\((bilder|3dtwinhomat)/[^)]+\.(jpg|png)\)|src="(bilder|3dtwinhomat)/[^"]+"' README.md | sed -E 's/^\]\(//; s/\)$//; s/^src="//; s/"$//'); do
     [ -f "$bild" ] || melde "README.md: Bild $bild fehlt"
 done

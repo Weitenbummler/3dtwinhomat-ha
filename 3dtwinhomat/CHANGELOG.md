@@ -1,5 +1,20 @@
 # Änderungen
 
+## 0.25.0
+
+- Haus mit KI beschreiben: In der Hilfe gibt es sechs Pakete (Vorbereitung, Hülle aus Fotos und einem Maß, Fenster und
+  Türen, Anbauten, Räume, Garten), mit denen eine KI das Haus Schritt für Schritt im Format der App beschreibt; die App
+  prüft jedes Ergebnis.
+- Zeitleiste: „Weihnachtsbeleuchtung ausblenden“ blendet Lichterketten mit der Eigenschaft „sichtbar“ ganz aus, etwa
+  für einen Sommertag mit verstellter Zeit.
+
+## 0.24.1
+
+- Unten im Fächer „Mehr“ steht die laufende Version. Nach einem Update erscheint in offenen Fenstern „Neue Version …
+  installiert“ mit „Neu laden“; Wandtablets laden selbst neu. Der Browser nimmt Seite und Programmdatei nicht mehr
+  ungeprüft aus seinem Zwischenspeicher. Bäume der Umgebung sind im Winter sofort kahl. Änderungen im Einzelnen:
+  CHANGELOG von 3DTwinHOMat 0.24.1.
+
 ## 0.24.0
 
 - Tor und Rollläden zurücksetzen (Ansicht, „Mehr“, Taste N, Bediener und

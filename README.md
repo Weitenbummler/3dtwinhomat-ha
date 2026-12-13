@@ -4,7 +4,7 @@
 <a href="#deutsch">Deutsch weiter unten</a></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.24.0-17191d">
+<img alt="Version" src="https://img.shields.io/badge/version-0.25.0-17191d">
 <img alt="Architectures" src="https://img.shields.io/badge/arch-aarch64%20%7C%20amd64-17191d">
 <img alt="Status" src="https://img.shields.io/badge/status-in%20development-8eb3ff">
 <img alt="Licence" src="https://img.shields.io/badge/licence-free%20private%20use-69717d">
@@ -24,7 +24,7 @@ show up, temperatures colour a heat map and the energy panel shows where your po
 weather follow the real time and place.
 
 This repository turns 3DTwinHOMat into a Home Assistant app (formerly “add-on”) for Home Assistant OS and Supervised.
-It contains released versions only. 3DTwinHOMat is still in development (version 0.24.0); a website with FAQ
+It contains released versions only. 3DTwinHOMat is still in development (version 0.25.0); a website with FAQ
 follows with version 1.0.
 
 ## Features
@@ -106,6 +106,21 @@ docker compose up -d --build
 Then open `http://localhost:8090` and create the first administrator. `DREIDTWINHOMAT_HA_ADRESSE` points to Home
 Assistant (default `http://localhost:8123`).
 
+### Describe your house with AI
+
+With an AI that understands images you can describe your house from photos and plans, step by step. Each pack contains
+the instructions for you, the task and rules for the AI and a valid example; the app checks every result. The packs are
+also in the app (Help → “Describing the house with AI”).
+
+| Step | Pack |
+|---|---|
+| 0 Preparation | [ki/3dtwinhomat-ki-0-vorbereitung-en.md](ki/3dtwinhomat-ki-0-vorbereitung-en.md) |
+| 1 Building shell | [ki/3dtwinhomat-ki-1-huelle-en.md](ki/3dtwinhomat-ki-1-huelle-en.md) |
+| 2 Windows, doors, gates | [ki/3dtwinhomat-ki-2-oeffnungen-en.md](ki/3dtwinhomat-ki-2-oeffnungen-en.md) |
+| 3 Extensions and outbuildings | [ki/3dtwinhomat-ki-3-anbauten-en.md](ki/3dtwinhomat-ki-3-anbauten-en.md) |
+| 4 Rooms | [ki/3dtwinhomat-ki-4-raeume-en.md](ki/3dtwinhomat-ki-4-raeume-en.md) |
+| 5 Garden | [ki/3dtwinhomat-ki-5-garten-en.md](ki/3dtwinhomat-ki-5-garten-en.md) |
+
 ## Privacy
 
 3DTwinHOMat runs entirely inside your Home Assistant and only talks to it. It sends no data to T3SCH.digital or
@@ -145,7 +160,7 @@ Fenster sind zu sehen, Temperaturen färben ein Wärmebild und das Feld Energie 
 Jahreszeit, Nacht und Wetter folgen der echten Zeit und dem Ort.
 
 Dieses Repository macht 3DTwinHOMat zu einer App (früher „Add-on“) für Home Assistant OS und Supervised. Hier stehen
-nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.24.0); eine Website mit Häufigen
+nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.25.0); eine Website mit Häufigen
 Fragen folgt mit Version 1.0.
 
 ## Funktionen
@@ -226,6 +241,21 @@ docker compose up -d --build
 
 Dann `http://localhost:8090` öffnen und den ersten Verwalter anlegen. `DREIDTWINHOMAT_HA_ADRESSE` zeigt auf Home
 Assistant (Standard `http://localhost:8123`).
+
+### Haus mit KI beschreiben
+
+Mit einer KI, die Bilder versteht, beschreibst du dein Haus aus Fotos und Plänen, Schritt für Schritt. Jedes Paket
+enthält die Anleitung für dich, Auftrag und Regeln für die KI und ein gültiges Beispiel; die App prüft jedes Ergebnis.
+Die Pakete gibt es auch in der App (Hilfe → „Haus mit KI beschreiben“).
+
+| Stufe | Paket |
+|---|---|
+| 0 Vorbereitung | [ki/3dtwinhomat-ki-0-vorbereitung-de.md](ki/3dtwinhomat-ki-0-vorbereitung-de.md) |
+| 1 Hülle | [ki/3dtwinhomat-ki-1-huelle-de.md](ki/3dtwinhomat-ki-1-huelle-de.md) |
+| 2 Fenster, Türen, Tore | [ki/3dtwinhomat-ki-2-oeffnungen-de.md](ki/3dtwinhomat-ki-2-oeffnungen-de.md) |
+| 3 Anbauten und Nebengebäude | [ki/3dtwinhomat-ki-3-anbauten-de.md](ki/3dtwinhomat-ki-3-anbauten-de.md) |
+| 4 Räume | [ki/3dtwinhomat-ki-4-raeume-de.md](ki/3dtwinhomat-ki-4-raeume-de.md) |
+| 5 Garten | [ki/3dtwinhomat-ki-5-garten-de.md](ki/3dtwinhomat-ki-5-garten-de.md) |
 
 ## Datenschutz
 
