@@ -4,7 +4,7 @@
 <a href="#deutsch">Deutsch weiter unten</a></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-0.25.1-17191d">
+<img alt="Version" src="https://img.shields.io/badge/version-0.26.0-17191d">
 <img alt="Architectures" src="https://img.shields.io/badge/arch-aarch64%20%7C%20amd64-17191d">
 <img alt="Status" src="https://img.shields.io/badge/status-in%20development-8eb3ff">
 <img alt="Licence" src="https://img.shields.io/badge/licence-free%20private%20use-69717d">
@@ -24,7 +24,7 @@ show up, temperatures colour a heat map and the energy panel shows where your po
 weather follow the real time and place.
 
 This repository turns 3DTwinHOMat into a Home Assistant app (formerly “add-on”) for Home Assistant OS and Supervised.
-It contains released versions only. 3DTwinHOMat is still in development (version 0.25.1); a website with FAQ
+It contains released versions only. 3DTwinHOMat is still in development (version 0.26.0); a website with FAQ
 follows with version 1.0.
 
 ## Features
@@ -165,7 +165,7 @@ Fenster sind zu sehen, Temperaturen färben ein Wärmebild und das Feld Energie 
 Jahreszeit, Nacht und Wetter folgen der echten Zeit und dem Ort.
 
 Dieses Repository macht 3DTwinHOMat zu einer App (früher „Add-on“) für Home Assistant OS und Supervised. Hier stehen
-nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.25.1); eine Website mit Häufigen
+nur veröffentlichte Versionen. 3DTwinHOMat ist noch in der Entwicklung (Version 0.26.0); eine Website mit Häufigen
 Fragen folgt mit Version 1.0.
 
 ## Funktionen

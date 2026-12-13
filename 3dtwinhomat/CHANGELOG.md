@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.26.0
+
+- Kamerafahrten: „Mehr“ → „Fahrten“ (Taste F) spielt gespeicherte Fahrten ab; Verwalter merken den aktuellen Blick
+  mit „Blick merken“. Aus einem Dashboard lassen sich Fahrten per Nachricht starten.
+- Bild speichern: „Mehr“ → „Bild speichern“ (Taste B, Umschalt+B doppelte Größe) legt die 3D-Ansicht als PNG auf dem
+  Gerät ab.
+- Schaltknöpfe: „Mehr“ → „Schalter zeigen“ (Taste S) legt Knöpfe auf Leuchten, Steckdosen, Schalter und Tore, die in
+  der Zuordnung mit `bedienung` freigegeben sind. Tore und Taster nur für Verwalter und mit Rückfrage.
+
 ## 0.25.1
 
 - Haus mit KI beschreiben: Startdatei – einer KI mit Internetzugang genügt ihr Link und „Lies diese Datei und arbeite sie

@@ -8,8 +8,8 @@ services:
     build:
       context: ./3dtwinhomat
       args:
-        BUILD_VERSION: "0.25.1"
-    image: 3dtwinhomat:0.25.1
+        BUILD_VERSION: "0.26.0"
+    image: 3dtwinhomat:0.26.0
     restart: unless-stopped
     # Host-Netz: Den ersten Verwalter legt man an derselben Maschine unter http://localhost:8090 an.
     network_mode: host
