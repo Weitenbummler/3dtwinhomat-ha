@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.28.0
+
+- Objekte finden: Suche nach Name, Raum oder Entität in „Haus“ und „Garten“, „Springe zu …“ je Abschnitt, lange
+  Listen zugeklappt.
+- Raum, Fenster, Tür oder Leuchte im Grundriss antippen öffnet die Einstellungen; in der Ansicht „„…“ bearbeiten“.
+
 ## 0.27.0
 
 - Fenster und Türen mit zwei Flügeln (`fluegel: 2`) und Anschlag links oder rechts. Offen stehen sie 45° nach innen,

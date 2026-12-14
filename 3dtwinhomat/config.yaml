@@ -1,7 +1,7 @@
 # 3DTwinHOMat als App für Home Assistant (ADR 0017 im Produkt-Repository).
 # © 2026 Oliver Tesch · T3SCH.digital
 name: 3DTwinHOMat
-version: "0.27.0"
+version: "0.28.0"
 slug: 3dtwinhomat
 description: Dein Haus in 3D – mit den Zuständen aus Home Assistant
 url: https://github.com/Weitenbummler/3dtwinhomat-ha
