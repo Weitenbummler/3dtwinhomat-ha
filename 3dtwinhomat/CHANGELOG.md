@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.1
+
+- Die Seitenwände eines Vorbaus mit Pultdach scheinen nicht mehr als Linie durch das Dach.
+- Der umlaufende Sockel läuft auch unter Brüstung und gemauerter Stütze; das Pflaster davor scheint nicht mehr durch.
+
 ## 0.30.0
 
 - Alle gängigen Dachformen: Sattel-, Walm-, Krüppelwalm-, Zelt-, Pult-, Mansard- und Flachdach; Dachfenster und
