@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.29.0
+
+- Neues Haus in drei Schritten: Größe (oder LoD2-Kachel), Haustyp, Räume. Sechs Haustypen von Bungalow bis
+  Mehrfamilienhaus legen Geschosse und Dach fest; auch als L-Form oder mit Anbau.
+- „Übliche Räume anlegen“ je Haustyp; Fenster, Türen und Umgebung bleiben als freiwillige Zusätze.
+- Geschlossene Anbauten (Windfang, Garage) sind innen verputzt statt mit der Fassade des Hauses; eine Tür der
+  Hauswand dorthin ist eine weiße Innentür.
+
 ## 0.28.0
 
 - Objekte finden: Suche nach Name, Raum oder Entität in „Haus“ und „Garten“, „Springe zu …“ je Abschnitt, lange

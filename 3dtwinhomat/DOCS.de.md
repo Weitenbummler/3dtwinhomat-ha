@@ -18,8 +18,8 @@ Voraussetzungen: Home Assistant OS oder Supervised auf aarch64 oder amd64 und ei
 
 1. **3D-Haus** öffnen. Beim ersten Start legt die App das **Musterhaus** an. Es läuft mit Vorführwerten und kennt
    schon die Verbindung `ha` zu diesem Home Assistant – ein Zugriffstoken ist nicht nötig.
-2. Unter **Haus** mit dem Assistenten das eigene Haus zeichnen (Umriss, Geschosse, Dach, Räume aus den Bereichen von
-   Home Assistant, Fenster und Türen) oder eine Hausdatei hochladen. Ein Foto oder Grundriss lässt sich als Vorlage
+2. Unter **Haus** mit dem Assistenten das eigene Haus anlegen (Größe, Haustyp mit Geschossen und Dach, Räume aus den
+   Bereichen von Home Assistant, dazu Fenster und Türen) oder eine Hausdatei hochladen. Ein Foto oder Grundriss lässt sich als Vorlage
    unterlegen.
 3. Unter **Smart Home** „Geräte aus Home Assistant“ öffnen: Die App schlägt Geräte je Raum vor. Vorschläge übernehmen
    oder Entitäten von Hand zuordnen (Quelle `ha`).

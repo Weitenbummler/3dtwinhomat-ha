@@ -18,8 +18,8 @@ Requirements: Home Assistant OS or Supervised on aarch64 or amd64, and a browser
 
 1. Open **3D house**. On first start the app creates the **sample house**. It runs with demo values and already knows
    the connection `ha` to this Home Assistant – no access token is needed.
-2. Under **House**, start the wizard to draw your own house (outline, floors, roof, rooms from your Home Assistant
-   areas, windows and doors), or upload a house file. A photo or floor plan can be placed underneath to trace.
+2. Under **House**, start the wizard to set up your own house (size, house type with floors and roof, rooms from your
+   Home Assistant areas, plus windows and doors), or upload a house file. A photo or floor plan can be placed underneath to trace.
 3. Under **Smart home**, open “Devices from Home Assistant”: the app suggests devices for each room. Accept the
    suggestions or assign entities by hand (source `ha`).
 4. Under **Garden**, add trees, hedges and garden equipment.
