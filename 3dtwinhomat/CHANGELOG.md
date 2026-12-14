@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.30.0
+
+- Alle gängigen Dachformen: Sattel-, Walm-, Krüppelwalm-, Zelt-, Pult-, Mansard- und Flachdach; Dachfenster und
+  Solarmodule auf jeder geneigten Fläche.
+- Anbauten mit Sattel-, Walm- oder Zeltdach; ein Satteldach läuft mit einer Kehle in das Hauptdach, so auch die L-Form.
+- LoD2 übernimmt die Dachform; neue Haustypen „Bungalow mit Walmdach“ und „Stadtvilla mit Walmdach“.
+
 ## 0.29.0
 
 - Neues Haus in drei Schritten: Größe (oder LoD2-Kachel), Haustyp, Räume. Sechs Haustypen von Bungalow bis

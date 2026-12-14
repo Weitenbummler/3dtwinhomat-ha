@@ -70,17 +70,18 @@ Garage, Vorbau, Carport oder Windfang neben dem Hauptgebäude.
 
 | Feld | Pflicht | Art | Beschreibung |
 |---|---|---|---|
-| `anbauten` | Kann | Liste von „Anbau“ (bis 50) | Einfache Körper mit Flach- oder Pultdach, auch offene Vordächer. |
+| `anbauten` | Kann | Liste von „Anbau“ (bis 50) | Einfache Körper mit Flach-, Pult-, Sattel-, Walm- oder Zeltdach, auch offene Vordächer. |
 | `anbauten[].kennung` | Muss | Kennung (a–z, 0–9, _) | Kurzer, eindeutiger Name für den Anbau, den Programme und Smart-Home-Zuordnungen verwenden. Nur Kleinbuchstaben, Ziffern und Unterstrich (a–z, 0–9, _), höchstens 64 Zeichen. Später nicht mehr ändern, sonst gehen Zuordnungen verloren – die Anzeige ändern Sie über den Namen. · Beispiel: `garage` |
 | `anbauten[].name` | Kann | Text je Sprache `{de: …, en: …}` | So erscheint der Anbau in der Oberfläche. Deutsch (de) ist empfohlen, Englisch (en) freiwillig. · Beispiel: `{de: Garage}` |
 | `anbauten[].umriss` | Muss | Punkte `[[x, y], …]`, 3 bis 500 | Außenmaß des Anbaus. Koordinaten in Metern als Paar [x, y]: x nach rechts, y nach unten, wie auf einem Plan mit Norden oben (die wahre Nordrichtung stellt der Nordwinkel ein). Den Nullpunkt legen Sie selbst fest, am besten an eine Hausecke. Die Punkte gehen einmal um die Fläche herum; der letzte wird automatisch mit dem ersten verbunden. · Beispiel: `[[12, 0], [15, 0], [15, 6], [12, 6]]` |
-| `anbauten[].hoehe` | Muss | Zahl in m, 0.5 bis 30 | Höhe der Wand über der Unterkante des Anbaus: beim Flachdach bis zur Attika, beim Pultdach bis zur Traufe (niedrigste Stelle des Dachs). · Beispiel: `2.7` |
+| `anbauten[].hoehe` | Muss | Zahl in m, 0.5 bis 30 | Höhe der Wand über der Unterkante des Anbaus: beim Flachdach bis zur Attika, bei geneigten Dächern bis zur Traufe (niedrigste Stelle des Dachs). · Beispiel: `2.7` |
 | `anbauten[].hoehenlage` | Kann | Zahl in m, -20 bis 50 | Höhe der Unterkante des Anbaus über der OKFF des untersten Geschosses (meist 0 oder leicht negativ). · Standard: 0 · Beispiel: `0` |
 | `anbauten[].dach` | Kann | Gruppe | Ohne Angabe hat der Anbau ein Flachdach. |
-| `anbauten[].dach.art` | Muss | Auswahl: `flach` (Flachdach), `pultdach` (Pultdach) | Flachdach oder Pultdach (Schleppdach). · Beispiel: `pultdach` |
-| `anbauten[].dach.neigung` | Kann | Zahl in °, 3 bis 60 | Neigung des Pultdachs in Grad. Das Dach steigt von der Traufe an, bis es die Fläche des Hauptdachs trifft oder die Hauswand erreicht – so gehen beide Dächer ineinander über. · Beispiel: `25` |
+| `anbauten[].dach.art` | Muss | Auswahl: `flach` (Flachdach), `pultdach` (Pultdach), `satteldach` (Satteldach), `walmdach` (Walmdach), `zeltdach` (Zeltdach) | Flachdach, Pultdach (Schleppdach, läuft ins Hauptdach über) oder ein eigenes Sattel-, Walm- oder Zeltdach. · Beispiel: `pultdach` |
+| `anbauten[].dach.neigung` | Kann | Zahl in °, 3 bis 60 | Neigung in Grad. Ein Pultdach steigt von der Traufe an, bis es die Fläche des Hauptdachs trifft oder die Hauswand erreicht – so gehen beide Dächer ineinander über. Sattel-, Walm- und Zeltdach steigen von allen Traufen zum First oder zur Spitze. · Beispiel: `25` |
 | `anbauten[].dach.abfall` | Kann | Auswahl: `oben` (oben (y klein)), `unten` (unten (y groß)), `links` (links (x klein)), `rechts` (rechts (x groß)) | Seite im Grundriss, zu der das Pultdach abfällt; meist die Seite, die vom Haus weg zeigt. · Beispiel: `unten` |
-| `anbauten[].dach.ueberstand` | Kann | Zahl in m, 0 bis 2 | Überstand an der Traufe und an freien Seiten, waagerecht gemessen. An der Hauswand und an Nachbaranbauten gibt es keinen Überstand. · Standard: 0.2 · Beispiel: `0.2` |
+| `anbauten[].dach.ueberstand` | Kann | Zahl in m, 0 bis 2 | Überstand an der Traufe und an freien Seiten, waagerecht gemessen. Beim Pultdach gibt es an der Hauswand und an Nachbaranbauten keinen Überstand. · Standard: 0.2 · Beispiel: `0.2` |
+| `anbauten[].dach.firstrichtung` | Kann | Auswahl: `x` (x (Ost–West)), `y` (y (Nord–Süd)) | Sattel- und Walmdach: Richtung des Firsts. Ohne Angabe läuft er entlang der längeren Seite. · Beispiel: `x` |
 | `anbauten[].offen` | Kann | ja/nein (`true`/`false`) | Ja für ein Vordach oder einen Carport: nur Dach auf Stützen an den freien Ecken, ohne Wände. · Standard: false · Beispiel: `false` |
 | `anbauten[].stuetze` | Kann | Gruppe | Art der Stützen an den freien Ecken eines offenen Anbaus. |
 | `anbauten[].stuetze.art` | Kann | Auswahl: `stahl` (Stahl), `holz` (Holz), `gemauert` (gemauert) | Stahl oder Holz (schlank) oder gemauert und verputzt in der Fassadenfarbe. · Standard: stahl · Beispiel: `gemauert` |
